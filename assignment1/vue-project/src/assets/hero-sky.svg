@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Crescent moon and stars above a mountain horizon">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050817"/>
+      <stop offset="0.55" stop-color="#101b3d"/>
+      <stop offset="1" stop-color="#23315a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.75" cy="0.28" r="0.42">
+      <stop offset="0" stop-color="#f0c36d" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#f0c36d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ridgeFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c3b66"/>
+      <stop offset="1" stop-color="#18223f"/>
+    </linearGradient>
+    <linearGradient id="ridgeNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10172c"/>
+      <stop offset="1" stop-color="#070b18"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="760" fill="url(#sky)"/>
+  <rect width="1200" height="760" fill="url(#glow)"/>
+
+  <g fill="#ffffff">
+    <circle cx="80" cy="96" r="1.6" opacity="0.85"/><circle cx="156" cy="188" r="1.1" opacity="0.6"/>
+    <circle cx="216" cy="74" r="2.1" opacity="0.9"/><circle cx="292" cy="242" r="1.3" opacity="0.7"/>
+    <circle cx="348" cy="128" r="1" opacity="0.55"/><circle cx="420" cy="66" r="1.8" opacity="0.8"/>
+    <circle cx="486" cy="210" r="1.2" opacity="0.6"/><circle cx="552" cy="112" r="1.5" opacity="0.75"/>
+    <circle cx="618" cy="256" r="1" opacity="0.5"/><circle cx="684" cy="88" r="2.2" opacity="0.95"/>
+    <circle cx="748" cy="176" r="1.1" opacity="0.6"/><circle cx="812" cy="58" r="1.4" opacity="0.7"/>
+    <circle cx="886" cy="228" r="1.7" opacity="0.85"/><circle cx="952" cy="120" r="1" opacity="0.55"/>
+    <circle cx="1024" cy="196" r="1.9" opacity="0.9"/><circle cx="1092" cy="76" r="1.2" opacity="0.65"/>
+    <circle cx="1150" cy="262" r="1.5" opacity="0.8"/><circle cx="120" cy="320" r="1" opacity="0.5"/>
+    <circle cx="260" cy="376" r="1.4" opacity="0.65"/><circle cx="400" cy="332" r="1" opacity="0.5"/>
+    <circle cx="760" cy="342" r="1.2" opacity="0.6"/><circle cx="980" cy="360" r="1" opacity="0.5"/>
+    <circle cx="1100" cy="418" r="1.3" opacity="0.6"/>
+  </g>
+
+  <g fill="#f0c36d">
+    <path d="M690 140l3.2 8.6 8.8 3.2-8.8 3.2-3.2 8.6-3.2-8.6-8.8-3.2 8.8-3.2z" opacity="0.9"/>
+    <path d="M238 148l2.2 5.9 6 2.2-6 2.2-2.2 5.9-2.2-5.9-6-2.2 6-2.2z" opacity="0.7"/>
+  </g>
+
+  <circle cx="880" cy="210" r="96" fill="#f6e2b0" opacity="0.08"/>
+  <circle cx="880" cy="210" r="72" fill="#f7e7bd"/>
+  <circle cx="912" cy="186" r="68" fill="#101b3d"/>
+  <circle cx="866" cy="234" r="9" fill="#e6d1a1" opacity="0.55"/>
+  <circle cx="898" cy="248" r="5" fill="#e6d1a1" opacity="0.45"/>
+
+  <path d="M0 568L150 452l120 78 138-126 152 132 118-74 142 106 130-88 150 106 100-62v246H0z" fill="url(#ridgeFar)"/>
+  <path d="M0 648l164-92 118 56 146-84 138 92 128-62 166 86 148-70 140 74 100-46v158H0z" fill="url(#ridgeNear)"/>
+
+  <g fill="none" stroke="#f0c36d" stroke-width="2" opacity="0.65">
+    <path d="M1022 606l30-52 26 15"/>
+    <circle cx="1018" cy="610" r="4"/>
+  </g>
+</svg>

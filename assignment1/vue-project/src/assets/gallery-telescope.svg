@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="A telescope on a tripod pointed at the stars">
+  <defs>
+    <linearGradient id="telescopeBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070b1b"/>
+      <stop offset="1" stop-color="#1a2444"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#telescopeBg)"/>
+  <g fill="#ffffff" opacity="0.8">
+    <circle cx="70" cy="72" r="1.5"/><circle cx="150" cy="140" r="1.1"/>
+    <circle cx="222" cy="66" r="1.9"/><circle cx="310" cy="112" r="1.2"/>
+    <circle cx="392" cy="58" r="1.6"/><circle cx="470" cy="130" r="1"/>
+    <circle cx="556" cy="82" r="1.8"/><circle cx="606" cy="178" r="1.2"/>
+    <circle cx="110" cy="222" r="1"/><circle cx="540" cy="232" r="1.4"/>
+  </g>
+  <path d="M470 44l2.6 7 7 2.6-7 2.6-2.6 7-2.6-7-7-2.6 7-2.6z" fill="#f0c36d"/>
+  <path d="M244 300L176 470h24l72-164zM348 300l68 170h-24l-72-164zM300 288v182h20V288z" fill="#2e3a5c"/>
+  <g transform="rotate(-24 300 280)">
+    <rect x="196" y="258" width="208" height="46" rx="12" fill="#d8dbe8"/>
+    <rect x="196" y="258" width="26" height="46" rx="8" fill="#f0c36d"/>
+    <rect x="378" y="250" width="34" height="62" rx="8" fill="#aab2c9"/>
+    <rect x="276" y="250" width="16" height="62" rx="5" fill="#7f8aa8"/>
+  </g>
+  <path d="M0 430l90-30 76 20 118-34 108 36 106-28 142 30v26H0z" fill="#080d1c"/>
+</svg>
